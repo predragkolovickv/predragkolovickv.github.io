@@ -20,7 +20,7 @@ window.CV_DATA = {
       "contact": "Contact",
       "present": "Present"
     },
-    "summary": "Lead QA Engineer with 8 years of experience in test automation, now working as an Angular front-end developer. Built a BDD test automation framework from scratch, led and mentored a team of automation engineers, and owned the team's CI/CD test infrastructure. I bring a quality-first mindset and strong analytical skills to every line of code I write.",
+    "summary": "Lead QA Engineer with 8 years of experience in test automation across the airline (NDC, SOAP/REST services) and iGaming / online gambling domains, now working as an Angular front-end developer. Built a BDD test automation framework from scratch, led and mentored a team of automation engineers, and owned the team's CI/CD test infrastructure. I bring a quality-first mindset and strong analytical skills to every line of code I write.",
     "highlights": [
       {
         "value": "8+",
@@ -52,11 +52,10 @@ window.CV_DATA = {
         "period": "2022 – 2025",
         "bullets": [
           "Designed and built a new BDD test automation framework from scratch (Java, Gradle, Selenium, Cucumber) and migrated smoke, regression, integration and API suites to it.",
-          "Refactored about 80% of automated suites and replaced slow UI preconditions with API calls, raising the regression pass rate to 98%.",
-          "Cut suite execution time by stabilizing scenarios and running them in parallel on Jenkins.",
-          "Led and mentored a team of automation engineers: task delegation, code reviews, onboarding, and regular technical workshops (API automation, Jenkins, Kibana, TestRail, Chrome DevTools).",
-          "Owned the automation infrastructure: Jenkins pipelines, test virtual machines, automatic rebuild of failed scenarios and maintenance tracking reports.",
-          "Wrote team automation standards and technical documentation; moved the codebase from SVN to Git with a defined branching strategy."
+          "Refactored about 80% of the suites, replaced slow UI preconditions with API calls and ran stable scenarios in parallel on Jenkins – 98% regression pass rate and shorter runs.",
+          "Led and mentored the automation team: task delegation, code reviews, onboarding and technical workshops (API automation, Jenkins, Kibana, TestRail, DevTools).",
+          "Owned the automation infrastructure: Jenkins pipelines, test VMs, rebuild of failed scenarios, a KPI database and data-preparation scripts for clean environments.",
+          "Turned production and manual-testing bugs into automated scenarios; evaluated new frameworks, attended two QA automation conferences, wrote team standards and moved the code from SVN to Git."
         ]
       },
       {
@@ -64,7 +63,7 @@ window.CV_DATA = {
         "role": "QA Automation Engineer",
         "period": "2020 – 2022",
         "bullets": [
-          "Developed and maintained automated web UI and API tests (Java, Selenium, TestNG) for multiple customers.",
+          "Developed and maintained automated web UI and API tests (Java, Selenium, TestNG) for a B2B iGaming (online gambling) platform – back office and player portal – across multiple customers.",
           "Owned the end-to-end automation for several customer configurations and presented new test coverage in demos to stakeholders.",
           "Built a Java tool that exports Jenkins test results into Excel reports automatically, and rebuilt the HTML test report to be responsive.",
           "Improved Jenkins jobs, proposed and helped implement a Microsoft Teams – Jenkins integration, and scripted automatic disk cleanup on test VMs."
@@ -75,14 +74,21 @@ window.CV_DATA = {
         "role": "Junior QA Automation Engineer",
         "period": "2018 – 2020",
         "bullets": [
-          "Tested SOAP and REST services manually (SoapUI, Postman) and with automation (Spring, Cucumber, Rest-Assured).",
-          "Maintained and extended a Java test automation framework and ran regression suites on Jenkins for environment sign-off and release verification.",
-          "Prepared detailed test reports and supported on-site user acceptance testing (UAT) with the client.",
-          "Worked in Scrum teams with two-week sprints."
+          "Airline industry: automated service testing of an airline NDC (New Distribution Capability) API at the SOAP layer – offer, order and pricing flows – with a Spring + Cucumber + Rest-Assured framework.",
+          "Manual SOAP/REST testing with SoapUI and Postman; ran regression suites on Jenkins for environment sign-off and release verification.",
+          "Prepared detailed test reports, supported on-site UAT with the client and worked in Scrum teams (Scrum and NDC trainings)."
         ]
       }
     ],
     "skillGroups": [
+      {
+        "name": "Domain Knowledge",
+        "items": [
+          "Airline / travel (NDC)",
+          "iGaming / online gambling",
+          "Back office & player portal"
+        ]
+      },
       {
         "name": "Test Automation",
         "items": [
@@ -113,7 +119,9 @@ window.CV_DATA = {
           "Java",
           "Gradle",
           "C#",
-          "SQL"
+          "SQL",
+          "MSSQL / Oracle",
+          "Linux"
         ]
       },
       {
@@ -127,16 +135,6 @@ window.CV_DATA = {
           "TestRail",
           "Kibana",
           "Fiddler"
-        ]
-      },
-      {
-        "name": "Practices",
-        "items": [
-          "Scrum / Agile",
-          "Code review",
-          "Test strategy",
-          "Mentoring",
-          "Technical documentation"
         ]
       }
     ],
@@ -185,7 +183,7 @@ window.CV_DATA = {
       "contact": "Kontakt",
       "present": "danas"
     },
-    "summary": "Lead QA inženjer sa 8 godina iskustva u automatizaciji testiranja, trenutno Angular front-end developer. Napravio sam BDD framework za automatsko testiranje od nule, vodio i mentorisao tim automation inženjera i bio odgovoran za CI/CD infrastrukturu za testiranje. Fokus na kvalitet i analitičke veštine unosim u svaki kod koji pišem.",
+    "summary": "Lead QA inženjer sa 8 godina iskustva u automatizaciji testiranja u avio-industriji (NDC, SOAP/REST servisi) i iGaming / online gambling domenu, trenutno Angular front-end developer. Napravio sam BDD framework za automatsko testiranje od nule, vodio i mentorisao tim automation inženjera i bio odgovoran za CI/CD infrastrukturu za testiranje. Fokus na kvalitet i analitičke veštine unosim u svaki kod koji pišem.",
     "highlights": [
       {
         "value": "8+",
@@ -217,11 +215,10 @@ window.CV_DATA = {
         "period": "2022 – 2025",
         "bullets": [
           "Osmislio i napravio novi BDD framework za automatsko testiranje od nule (Java, Gradle, Selenium, Cucumber) i na njega preneo smoke, regresione, integracione i API testove.",
-          "Refaktorisao oko 80% automatizovanih test suite-ova i spore UI preduslove zamenio API pozivima, čime je uspešnost regresionih testova podignuta na 98%.",
-          "Skratio vreme izvršavanja test suite-ova stabilizacijom scenarija i paralelnim pokretanjem na Jenkins-u.",
-          "Vodio i mentorisao tim automation inženjera: delegiranje zadataka, code review, uvođenje novih kolega i redovne tehničke radionice (API automatizacija, Jenkins, Kibana, TestRail, Chrome DevTools).",
-          "Odgovoran za infrastrukturu automatizacije: Jenkins pipeline-ove, test virtuelne mašine, automatsko ponovno pokretanje palih scenarija i izveštaje o održavanju.",
-          "Napisao timske standarde za automatizaciju i tehničku dokumentaciju; prebacio kod sa SVN-a na Git uz definisanu strategiju grananja."
+          "Refaktorisao oko 80% test suite-ova, spore UI preduslove zamenio API pozivima i stabilne scenarije pokretao paralelno na Jenkins-u – 98% uspešnost regresije i kraće izvršavanje.",
+          "Vodio i mentorisao tim za automatizaciju: delegiranje zadataka, code review, uvođenje novih kolega i tehničke radionice (API automatizacija, Jenkins, Kibana, TestRail, DevTools).",
+          "Odgovoran za infrastrukturu automatizacije: Jenkins pipeline-ove, test VM-ove, ponovno pokretanje palih scenarija, KPI bazu podataka i skripte za pripremu podataka na čistim okruženjima.",
+          "Greške iz produkcije i ručnog testiranja pretvarao u automatizovane scenarije; evaluirao nove framework-e, bio na dve QA konferencije, napisao timske standarde i prebacio kod sa SVN-a na Git."
         ]
       },
       {
@@ -229,7 +226,7 @@ window.CV_DATA = {
         "role": "QA Automation inženjer",
         "period": "2020 – 2022",
         "bullets": [
-          "Razvoj i održavanje automatizovanih web UI i API testova (Java, Selenium, TestNG) za više klijenata.",
+          "Razvoj i održavanje automatizovanih web UI i API testova (Java, Selenium, TestNG) za B2B iGaming (online gambling) platformu – back office i portal za igrače – za više klijenata.",
           "Odgovornost za kompletnu automatizaciju za nekoliko klijentskih konfiguracija i prezentovanje novih testova na demo sastancima.",
           "Napravio Java alat koji automatski prenosi rezultate testova sa Jenkins-a u Excel izveštaje i redizajnirao HTML izveštaj o testovima da bude responzivan.",
           "Unapredio Jenkins job-ove, predložio i učestvovao u realizaciji integracije Microsoft Teams – Jenkins i napisao skriptu za automatsko čišćenje diska na test VM-ovima."
@@ -240,14 +237,21 @@ window.CV_DATA = {
         "role": "Junior QA Automation inženjer",
         "period": "2018 – 2020",
         "bullets": [
-          "Ručno (SoapUI, Postman) i automatsko (Spring, Cucumber, Rest-Assured) testiranje SOAP i REST servisa.",
-          "Održavanje i proširivanje Java framework-a za automatsko testiranje i pokretanje regresionih testova na Jenkins-u za potvrdu okruženja i verifikaciju release-a.",
-          "Priprema detaljnih izveštaja o testiranju i podrška klijentu tokom korisničkog prihvatnog testiranja (UAT) na licu mesta.",
-          "Rad u Scrum timovima kroz sprintove od dve nedelje."
+          "Avio-industrija: automatsko testiranje servisa NDC (New Distribution Capability) API-ja avio-kompanije na SOAP sloju – ponude, rezervacije i cene – kroz Spring + Cucumber + Rest-Assured framework.",
+          "Ručno SOAP/REST testiranje u SoapUI-ju i Postman-u; regresioni testovi na Jenkins-u za potvrdu okruženja i verifikaciju release-a.",
+          "Detaljni izveštaji o testiranju, podrška klijentu tokom UAT-a na licu mesta i rad u Scrum timovima (obuke iz Scrum-a i NDC-a)."
         ]
       }
     ],
     "skillGroups": [
+      {
+        "name": "Poznavanje domena",
+        "items": [
+          "Avio-industrija (NDC)",
+          "iGaming / online gambling",
+          "Back office i portal za igrače"
+        ]
+      },
       {
         "name": "Automatizacija testiranja",
         "items": [
@@ -278,7 +282,9 @@ window.CV_DATA = {
           "Java",
           "Gradle",
           "C#",
-          "SQL"
+          "SQL",
+          "MSSQL / Oracle",
+          "Linux"
         ]
       },
       {
@@ -292,16 +298,6 @@ window.CV_DATA = {
           "TestRail",
           "Kibana",
           "Fiddler"
-        ]
-      },
-      {
-        "name": "Prakse",
-        "items": [
-          "Scrum / Agile",
-          "Code review",
-          "Strategija testiranja",
-          "Mentorstvo",
-          "Tehnička dokumentacija"
         ]
       }
     ],
